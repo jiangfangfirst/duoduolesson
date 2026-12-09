@@ -1,0 +1,1 @@
+window.DH_LESSON={"id":"mwuocav7nxlk9","title":"轴对称图形与等腰三角形（8上）","date":"2026-11-24","subject":"数学","folder":"","sections":[{"id":"mwm9nao7qpc8j","name":"未分组","desc":""}],"homeworks":["hw_新建备课4199"],"questions":[]};
