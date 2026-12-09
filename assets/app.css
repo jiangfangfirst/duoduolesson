@@ -685,7 +685,11 @@ button { font: inherit; color: inherit; }
 .q-ans[hidden] { display: none; }
 .ans-extra-line, .ans-auto-line { color: var(--ans-ink); line-height: 1.8; }
 .ans-auto-line.fix-line { white-space: pre-wrap; }
-.ans-tail, .stem-tail { display: none; }
+/* 答案正文就包在 .ans-tail 里（主程序的答案容器），手机上必须显示；
+   只有空占位（.is-ph，提示「点击填写答案」之类）才隐掉 */
+.ans-tail { display: block; }
+.ans-tail.is-ph, .ans-tail:empty { display: none; }
+.stem-tail { display: none; }
 
 /* ───────── 卷面排版元素（与主程序同名类，保持视觉习惯） ───────── */
 .blank {
